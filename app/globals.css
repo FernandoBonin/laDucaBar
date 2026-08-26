@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #141313;
+    --surface-container-lowest: #0e0e0e;
+    --surface-container-low: #1c1b1b;
+    --surface-container: #201f1f;
+    --surface-container-high: #2b2a2a;
+    --surface-container-highest: #353434;
+    --on-surface: #e5e2e1;
+    --on-surface-variant: #c4c7c7;
+    --outline: #8e9192;
+    --outline-variant: #444748;
+    --primary: #c9c6c5;
+    --on-primary: #313030;
+    --primary-container: #0a0a0a;
+  }
+
+  body {
+    background-color: #141313;
+    color: #e5e2e1;
+    min-height: 100dvh;
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom scrollbar hiding utility for horizontal category nav */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+

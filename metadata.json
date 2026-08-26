@@ -1,0 +1,6 @@
+{
+  "name": "La Duca Bar",
+  "description": "Cardápio digital de consulta do La Duca Bar - Tatuapé. Boa comida, bons drinks e música.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
